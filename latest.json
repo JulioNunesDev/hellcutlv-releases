@@ -1,16 +1,18 @@
 {
- "version": "1.0.8",
- "date": "2026-11-27",
+ "version": "1.0.9",
+ "date": "2026-12-04",
  "notes": [
-  "Formatos virais novos: título fixo o vídeo todo, seta no 1º segundo, carimbos (\"IMPOSSÍVEL\", \"BUGOU\"…), micro-cortes de 8–15 s, Top 5 da live, moldura de post e compilação de streamers.",
-  "O Editor AI conserta sozinho: o corte que ele segurou é refeito (começo mais forte, final no desfecho, mais ritmo) e fica a melhor versão. Ele também aprende o que dá views no seu canal.",
-  "Lives longas de até 12 horas: o programa baixa só os trechos que viram corte, muito mais rápido e leve.",
-  "Vários pedidos ao mesmo tempo, sem travar o PC, e as telas se atualizam sozinhas (sem F5).",
-  "Visual novo: página Início, Ao vivo com prévia da live, Ajuda com todas as funções e o Calendário mais claro.",
-  "Narração grátis pelo VoiceStudio (opcional): use a sua voz clonada sem gastar créditos do ElevenLabs."
+  "Detalhes do jogo (novo): monta sozinho um Short narrado de curiosidades do jogo (\"Detalhes REALISTAS do GTA 6\") com vídeos garimpados na internet, roteiro contado, seta no detalhe e a sua voz. Menu → Cortar → Detalhes do jogo.",
+  "Reports (novo): mande bug ou sugestão com prints direto do programa; o diagnóstico vai junto (sem as suas chaves) e a resposta aparece ali.",
+  "IAs grátis no limite não estragam mais o corte: o pedido pausa e continua sozinho quando elas liberam.",
+  "Capa no 1º quadro do vídeo: a grade do seu perfil mostra o título, não a facecam. Capa com IA grátis também.",
+  "YouTube com login voltou a baixar e o arquivo de cookies estragado é ignorado com explicação.",
+  "Mais estável: Instagram manda um Reel por vez (não trava em \"processando\"), parte de live que falha é refeita, Sair com corte rodando não trava mais e mensagem clara se o Windows bloquear o ffmpeg.",
+  "Visual: Configurações em abas, Redes sociais em cartões, página do pedido mais organizada e ícone de ajuda em cada campo.",
+  "Segurança: bibliotecas atualizadas (falhas conhecidas corrigidas)."
  ],
- "url": "https://github.com/JulioNunesDev/hellcutlv-releases/releases/download/v1.0.8/HELLCUTLV-Setup.exe",
- "sha256": "26772cecc3ed1b61d270c98949244afa4dffdc44da6fd992265c85d4a5a3e380",
- "size": 333519210,
- "sig": "cTCtSGtDqAgCtLqS2B-lkYr7sEAjVtP7-1Ktz9xGxAeCux0t2pj5fr9agAPf6eCB-SoMDewrrMxUHGoahYqpAQ"
+ "url": "https://github.com/JulioNunesDev/hellcutlv-releases/releases/download/v1.0.9/HELLCUTLV-Setup.exe",
+ "sha256": "d6699c6c8d2efcc0a385a51a63b50d9a83f3ee9c7a27348b43372fad084c52c2",
+ "size": 342902802,
+ "sig": "Vbr8Cp47fDj3JTJbx-FRo4H_ZWFWB5ARQkNJRdkz9IfEDMbtogtQLmV_0wD4_Yg7Gzu-MiDGYWxQEfYofm_oCA"
 }
