@@ -1,18 +1,16 @@
 {
- "version": "1.0.9",
- "date": "2026-12-04",
+ "version": "1.0.10",
+ "date": "2026-12-21",
  "notes": [
-  "Detalhes do jogo (novo): monta sozinho um Short narrado de curiosidades do jogo (\"Detalhes REALISTAS do GTA 6\") com vídeos garimpados na internet, roteiro contado, seta no detalhe e a sua voz. Menu → Cortar → Detalhes do jogo.",
-  "Reports (novo): mande bug ou sugestão com prints direto do programa; o diagnóstico vai junto (sem as suas chaves) e a resposta aparece ali.",
-  "IAs grátis no limite não estragam mais o corte: o pedido pausa e continua sozinho quando elas liberam.",
-  "Capa no 1º quadro do vídeo: a grade do seu perfil mostra o título, não a facecam. Capa com IA grátis também.",
-  "YouTube com login voltou a baixar e o arquivo de cookies estragado é ignorado com explicação.",
-  "Mais estável: Instagram manda um Reel por vez (não trava em \"processando\"), parte de live que falha é refeita, Sair com corte rodando não trava mais e mensagem clara se o Windows bloquear o ffmpeg.",
-  "Visual: Configurações em abas, Redes sociais em cartões, página do pedido mais organizada e ícone de ajuda em cada campo.",
-  "Segurança: bibliotecas atualizadas (falhas conhecidas corrigidas)."
+  "Seus dados do YouTube mais protegidos: as estatísticas do seu canal não vão mais para a IA nem para os avisos do celular.",
+  "Desconectou, apagou: ao desconectar o canal, o programa apaga as estatísticas dele e cancela o acesso no Google.",
+  "Prazo de 30 dias: números do YouTube que passam de 30 dias sem ser conferidos são apagados sozinhos.",
+  "Resultados por rede: YouTube, Instagram e TikTok aparecem cada um no seu quadro.",
+  "O que saiu, para seguir as regras do YouTube: a nota do Caçador nos vídeos do YouTube, a Oportunidade de streamer, a previsão da meta e o gráfico \"Onde o público sai\". A edição continua aprendendo com os cortes que você aprova ou recusa e com os seus Reels.",
+  "Instagram: conta removida não aparece mais como conectada."
  ],
- "url": "https://github.com/JulioNunesDev/hellcutlv-releases/releases/download/v1.0.9/HELLCUTLV-Setup.exe",
- "sha256": "d6699c6c8d2efcc0a385a51a63b50d9a83f3ee9c7a27348b43372fad084c52c2",
- "size": 342902802,
- "sig": "Vbr8Cp47fDj3JTJbx-FRo4H_ZWFWB5ARQkNJRdkz9IfEDMbtogtQLmV_0wD4_Yg7Gzu-MiDGYWxQEfYofm_oCA"
+ "url": "https://github.com/JulioNunesDev/hellcutlv-releases/releases/download/v1.0.10/HELLCUTLV-Setup.exe",
+ "sha256": "1b1a4bc3bcc81a510b04237abce70b089e5b3805b1b06436028f0f3ccc973823",
+ "size": 342958922,
+ "sig": "FtygTcdp3VuKKP92TdeWNdc9M9XroyWOxSAnLIGcrodM5bQ3hmT05kXy5KOTqw6b_9JaW6fbr5cUExUSzAfoAw"
 }
