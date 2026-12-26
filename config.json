@@ -1,11 +1,11 @@
 {
  "v": 1,
- "date": "2026-12-25T05:03:18+00:00",
- "yt_daily": 2,
+ "date": "2026-12-26T04:54:09+00:00",
+ "yt_daily": 4,
  "msg": "Limite temporário de posts por dia no YouTube até o Google liberar mais cota. Instagram e TikTok seguem normal.",
  "kind": "warn",
  "lic_servers": [
   "https://hellcutlv-balcao.julionunesdev.workers.dev"
  ],
- "sig": "GCdBfYJM3CJvmkMP-olB8pWOa9S0Zt7flvqTwkEQoFYc3gXihDm9ZrGZcEwJxQU_vlwhM7zua_Imh7y4w7GSDQ"
+ "sig": "AX8dfXPEgWCyCwBGEyZ5L_rr48Yw_F5LtH3rx8r8cLRExpclgNsTIWRCfeI6Zw7xidIjwzvqpusISux-BthQAQ"
 }
