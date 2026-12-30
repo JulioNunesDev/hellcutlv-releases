@@ -1,16 +1,15 @@
 {
- "version": "1.0.10",
- "date": "2026-12-21",
+ "version": "1.0.11",
+ "date": "2026-12-30",
  "notes": [
-  "Seus dados do YouTube mais protegidos: as estatísticas do seu canal não vão mais para a IA nem para os avisos do celular.",
-  "Desconectou, apagou: ao desconectar o canal, o programa apaga as estatísticas dele e cancela o acesso no Google.",
-  "Prazo de 30 dias: números do YouTube que passam de 30 dias sem ser conferidos são apagados sozinhos.",
-  "Resultados por rede: YouTube, Instagram e TikTok aparecem cada um no seu quadro.",
-  "O que saiu, para seguir as regras do YouTube: a nota do Caçador nos vídeos do YouTube, a Oportunidade de streamer, a previsão da meta e o gráfico \"Onde o público sai\". A edição continua aprendendo com os cortes que você aprova ou recusa e com os seus Reels.",
-  "Instagram: conta removida não aparece mais como conectada."
+  "Instagram automático: conecte a sua conta em Conta → Redes sociais → Conectar minha conta e os Reels saem sozinhos, na hora ou agendados, com legenda e capa.",
+  "Precisa de conta profissional: Criador ou Empresa. É grátis e muda no próprio app do Instagram.",
+  "Resultados do Instagram: views e curtidas dos Reels postados pelo programa.",
+  "Resultados do YouTube: a tabela agora mostra a duração média de cada Short, ao lado da % média assistida.",
+  "Aviso para renovar: a autorização da Meta vale cerca de 60 dias e a tela avisa antes de vencer."
  ],
- "url": "https://github.com/JulioNunesDev/hellcutlv-releases/releases/download/v1.0.10/HELLCUTLV-Setup.exe",
- "sha256": "1b1a4bc3bcc81a510b04237abce70b089e5b3805b1b06436028f0f3ccc973823",
- "size": 342958922,
- "sig": "FtygTcdp3VuKKP92TdeWNdc9M9XroyWOxSAnLIGcrodM5bQ3hmT05kXy5KOTqw6b_9JaW6fbr5cUExUSzAfoAw"
+ "url": "https://github.com/JulioNunesDev/hellcutlv-releases/releases/download/v1.0.11/HELLCUTLV-Setup.exe",
+ "sha256": "15965963dd7fe9ab5d870187d9387f46ad8f70c3ca7b9075f1a556ff3d1b257b",
+ "size": 342977174,
+ "sig": "ilen2BpKhHBbj4oL8eNpD5qCI41X0xsj4ToU1Ml3eGJMcTbSoB0nilOOMQANkGLruWZajp57vC17LJh-eoPqCw"
 }
